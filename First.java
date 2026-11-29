@@ -8,4 +8,5 @@ Class A{
 		System.out.println(a,b,c);
 		System.out.println(e);
 		System.out.println(d);
+		System.out.println(d,a,b);
 	}
