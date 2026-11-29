@@ -7,4 +7,5 @@ Class A{
 		d=30;
 		System.out.println(a,b,c);
 		System.out.println(e);
+		System.out.println(d);
 	}
