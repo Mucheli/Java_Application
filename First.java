@@ -9,4 +9,6 @@ Class A{
 		System.out.println(e);
 		System.out.println(d);
 		System.out.println(d,a,b);
+		System.out.println(a,b,c);
+
 	}
